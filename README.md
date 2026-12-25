@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./mountains-noir.jpg" />
-  <img width="100%" src="./horizon.gif" alt="lomcly — Software developer · Building Wallfor for Fedora" />
+  <img width="100%" src="./noir-motion.svg" alt="lomcly — Software developer · Building Wallfor for Fedora" />
 </picture>
 
 <picture>
